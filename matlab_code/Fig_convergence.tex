@@ -1,0 +1,84 @@
+% Requires: \usepackage{pgfplots} \usepackage{tikz} \usepackage{amsmath} \pgfplotsset{compat=1.15}
+\centering
+\begin{tikzpicture}
+
+\begin{axis}[%
+width=8.5in, height=6.7in,
+xmin=1, xmax=25,
+ymode=log,
+ymin=1e-9, ymax=1e-1,
+xlabel={Sweep index (Algorithm 1 coordinate-ascent step)}, xtick={2,4,6,8,10,12,14,16},
+ytick={1e-9,1e-7,1e-5,1e-3,1e-1},
+ylabel={Optimality gap $1-\mathcal{F}(\boldsymbol\theta_r,\boldsymbol\nu)/\mathcal{F}_{\text{final}}$},
+xlabel style={font=\color{white!15!black},at={(ticklabel cs:0.5)}, yshift=-10pt},
+ylabel style={font=\color{white!15!black},at={(ticklabel cs:0.5)},yshift=10pt},
+axis background/.style={fill=white},
+xmajorgrids,
+ymajorgrids,
+legend style={at={(axis cs: 15,7e-2)},anchor=north east,legend cell align=left,align=left,draw=white!15!black}
+]
+\addplot [color=black, line width=1.2pt, mark size=3.5pt, mark=square, mark options={solid, black}]
+  table[row sep=crcr]{%
+1	1.872605e-02\\
+2	4.821964e-04\\
+3	1.632767e-04\\
+4	8.394766e-05\\
+5	4.435535e-05\\
+6	1.683481e-05\\
+7	6.275200e-06\\
+8	9.954430e-07\\
+9	1.000000e-09\\
+10	1.000000e-09\\
+11	1.000000e-09\\
+12	1.000000e-09\\
+13	1.000000e-09\\
+14	1.000000e-09\\
+15	1.000000e-09\\
+16	1.000000e-09\\
+};
+\addlegendentry{$N = 80$}
+
+\addplot [color=black, line width=1.2pt, mark size=3.5pt, mark=diamond, mark options={solid, black}]
+  table[row sep=crcr]{%
+1	1.192850e-02\\
+2	3.506669e-04\\
+3	1.470070e-04\\
+4	7.883229e-05\\
+5	4.885320e-05\\
+6	3.097742e-05\\
+7	2.335658e-05\\
+8	1.743895e-05\\
+9	6.609280e-06\\
+10	1.169435e-06\\
+11	1.000000e-09\\
+12	1.000000e-09\\
+13	1.000000e-09\\
+14	1.000000e-09\\
+15	1.000000e-09\\
+16	1.000000e-09\\
+};
+\addlegendentry{$N = 140$}
+
+\addplot [color=black, line width=1.2pt, mark size=3.5pt, mark=o, mark options={solid, black}]
+  table[row sep=crcr]{%
+1	1.006812e-02\\
+2	2.652821e-04\\
+3	1.275832e-04\\
+4	6.835774e-05\\
+5	3.088371e-05\\
+6	1.615489e-05\\
+7	5.220527e-06\\
+8	1.860080e-06\\
+9	6.468062e-07\\
+10	6.132271e-07\\
+11	5.867117e-07\\
+12	3.893949e-07\\
+13	1.384292e-07\\
+14	1.150105e-08\\
+15	1.000000e-09\\
+16	1.000000e-09\\
+};
+\addlegendentry{$N = 200$}
+
+\end{axis}
+\end{tikzpicture}

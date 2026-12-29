@@ -1,0 +1,111 @@
+% Requires: \usepackage{pgfplots} \usepackage{tikz} \usepackage{amsmath} \pgfplotsset{compat=1.15}
+\centering
+\begin{tikzpicture}
+
+\begin{axis}[%
+width=8.5in, height=6.7in,
+xmin=1, xmax=25,
+ymode=log,
+ymin=1e-9, ymax=1e-1,
+xlabel={Sweep index (Algorithm 2 inner coordinate-ascent step)}, xtick={5,10,15,20,25},
+ytick={1e-9,1e-7,1e-5,1e-3,1e-1},
+ylabel={Optimality gap $1-G(\boldsymbol\theta_r,\boldsymbol\nu)/G_{\text{final}}$},
+xlabel style={font=\color{white!15!black},at={(ticklabel cs:0.5)}, yshift=-10pt},
+ylabel style={font=\color{white!15!black},at={(ticklabel cs:0.5)},yshift=10pt},
+axis background/.style={fill=white},
+xmajorgrids,
+ymajorgrids,
+legend style={at={(axis cs: 24,7e-2)},anchor=north east,legend cell align=left,align=left,draw=white!15!black}
+]
+\addplot [color=black, line width=1.2pt, mark size=3.5pt, mark=square, mark options={solid, black}]
+  table[row sep=crcr]{%
+1	6.463457e-01\\
+2	2.413686e-01\\
+3	1.150013e-01\\
+4	6.852206e-02\\
+5	4.769844e-02\\
+6	3.541258e-02\\
+7	2.593489e-02\\
+8	2.089239e-02\\
+9	1.672894e-02\\
+10	1.189682e-02\\
+11	7.092190e-03\\
+12	4.279651e-03\\
+13	2.894716e-03\\
+14	1.958053e-03\\
+15	1.081058e-03\\
+16	5.697574e-04\\
+17	3.110193e-04\\
+18	1.742238e-04\\
+19	1.080743e-04\\
+20	6.317371e-05\\
+21	3.737854e-05\\
+22	2.717238e-05\\
+23	1.546521e-05\\
+24	1.000000e-09\\
+25	1.000000e-09\\
+};
+\addlegendentry{$N = 80$}
+
+\addplot [color=black, line width=1.2pt, mark size=3.5pt, mark=diamond, mark options={solid, black}]
+  table[row sep=crcr]{%
+1	7.526720e-01\\
+2	3.171804e-01\\
+3	1.609184e-01\\
+4	1.001752e-01\\
+5	7.441974e-02\\
+6	5.893451e-02\\
+7	4.560650e-02\\
+8	3.380003e-02\\
+9	2.438959e-02\\
+10	2.059065e-02\\
+11	1.764323e-02\\
+12	1.383049e-02\\
+13	1.161986e-02\\
+14	1.054459e-02\\
+15	9.786811e-03\\
+16	1.687481e-03\\
+17	5.839932e-04\\
+18	4.012185e-04\\
+19	2.601804e-04\\
+20	1.899669e-04\\
+21	1.420980e-04\\
+22	9.331793e-05\\
+23	7.363379e-05\\
+24	3.794815e-05\\
+25	1.000000e-09\\
+};
+\addlegendentry{$N = 140$}
+
+\addplot [color=black, line width=1.2pt, mark size=3.5pt, mark=o, mark options={solid, black}]
+  table[row sep=crcr]{%
+1	8.101459e-01\\
+2	4.357614e-01\\
+3	2.323263e-01\\
+4	1.560787e-01\\
+5	1.111155e-01\\
+6	7.642375e-02\\
+7	4.315470e-02\\
+8	2.782054e-02\\
+9	1.634199e-02\\
+10	1.126331e-02\\
+11	4.500043e-03\\
+12	1.641104e-03\\
+13	9.647207e-04\\
+14	6.937070e-04\\
+15	4.582453e-04\\
+16	3.473277e-04\\
+17	2.665639e-04\\
+18	1.726517e-04\\
+19	1.389788e-04\\
+20	1.076826e-04\\
+21	7.829624e-05\\
+22	5.127503e-05\\
+23	3.469178e-05\\
+24	6.676342e-06\\
+25	1.000000e-09\\
+};
+\addlegendentry{$N = 200$}
+
+\end{axis}
+\end{tikzpicture}

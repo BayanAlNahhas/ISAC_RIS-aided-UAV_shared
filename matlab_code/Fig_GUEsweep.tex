@@ -1,0 +1,56 @@
+% Requires: \usepackage{pgfplots} \usepackage{tikz} \pgfplotsset{compat=1.15}
+\centering
+\begin{tikzpicture}
+\begin{axis}[%
+width=8.5in, height=6.7in,
+xmin=1, xmax=10,
+xlabel={Number of GUEs $K$}, xtick={1,2,3,4,5,6,8,10},
+ylabel={DL UAV rate (bps/Hz)},
+xlabel style={font=\color{white!15!black},at={(ticklabel cs:0.5)}, yshift=-10pt},
+ylabel style={font=\color{white!15!black},at={(ticklabel cs:0.5)},yshift=10pt},
+axis background/.style={fill=white},
+xmajorgrids,
+ymajorgrids,
+legend style={legend cell align=left, align=left, draw=white!15!black}
+]
+\addplot [color=black, line width=1.2pt, mark size=5.5pt, mark=o, mark options={solid, black}]
+  table[row sep=crcr]{%
+1	9.434071\\
+2	8.584529\\
+3	7.817562\\
+4	6.731603\\
+5	6.886648\\
+6	6.481004\\
+8	5.813368\\
+10	5.117732\\
+};
+\addlegendentry{STAR-RIS (ideal)}
+
+\addplot [color=black, line width=1.2pt, mark size=5.5pt, mark=square, mark options={solid, black}]
+  table[row sep=crcr]{%
+1	7.082213\\
+2	5.640820\\
+3	4.893887\\
+4	4.275129\\
+5	3.334162\\
+6	3.504713\\
+8	2.933891\\
+10	2.394623\\
+};
+\addlegendentry{STAR-RIS (coupled)}
+
+\addplot [color=black, line width=1.2pt, mark size=5.5pt, mark=triangle, mark options={solid, black}]
+  table[row sep=crcr]{%
+1	5.170200\\
+2	4.319321\\
+3	3.098427\\
+4	2.612947\\
+5	1.996581\\
+6	1.999821\\
+8	1.697982\\
+10	1.385163\\
+};
+\addlegendentry{no STAR-RIS}
+
+\end{axis}
+\end{tikzpicture}
