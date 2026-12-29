@@ -1,0 +1,24 @@
+# Created by Octave 8.4.0, Tue Dec 29 03:23:54 2026 UTC <root@vm>
+# name: N_vec
+# type: matrix
+# rows: 1
+# columns: 3
+ 80 140 200
+
+
+# name: S_vec
+# type: matrix
+# rows: 1
+# columns: 3
+ 40 50 60
+
+
+# name: sumRMSE
+# type: matrix
+# rows: 3
+# columns: 3
+ 0.38996256688373393 0.30309482282897249 0.228871152835222
+ 0.37060751706788703 0.28557186202326118 0.23354641478428653
+ 0.39534820734297094 0.27838701053613751 0.21944429654983821
+
+
