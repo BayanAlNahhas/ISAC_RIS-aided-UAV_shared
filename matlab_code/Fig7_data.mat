@@ -1,0 +1,85 @@
+# Created by Octave 8.4.0, Tue Dec 29 02:35:00 2026 UTC <root@vm>
+# name: loc_al
+# type: matrix
+# rows: 1
+# columns: 3
+ 15.23 17.309999999999999 17.870000000000001
+
+
+# name: loc_az
+# type: matrix
+# rows: 1
+# columns: 3
+ 10.140000000000001 12.26 13.359999999999999
+
+
+# name: sumRMSE_proposed
+# type: matrix
+# rows: 1
+# columns: 3
+ 0.27000000000000185 0.23000000000000215 0.27000000000000185
+
+
+# name: sumRMSE_coupled
+# type: matrix
+# rows: 1
+# columns: 3
+ 0.29285611805518785 0.24947002649145691 0.29285611805518785
+
+
+# name: sumRMSE_random
+# type: matrix
+# rows: 1
+# columns: 3
+ 0.35720507606993174 0.27427617960939565 0.28035497882298427
+
+
+# name: sumRMSE_noRIS
+# type: matrix
+# rows: 1
+# columns: 3
+ 0.43150457425574451 0.32375595916801958 0.33126227260412716
+
+
+# name: rate_starris_perf
+# type: matrix
+# rows: 1
+# columns: 3
+ 6.4776181718940222 6.1120533631088945 6.0697416565852631
+
+
+# name: rate_starris_imperf
+# type: matrix
+# rows: 1
+# columns: 3
+ 6.2116371155118548 5.5660958949404105 6.019509593803007
+
+
+# name: rate_coupled_imperf
+# type: matrix
+# rows: 1
+# columns: 3
+ 3.7560966889851235 4.0435413261606685 2.7863889421650021
+
+
+# name: rate_noRIS_perf
+# type: matrix
+# rows: 1
+# columns: 3
+ 2.9569459495731309 3.1699960139060597 3.3793914950449508
+
+
+# name: rate_noRIS_imperf
+# type: matrix
+# rows: 1
+# columns: 3
+ 2.3076942496042196 2.6958627035214935 2.7071585533426497
+
+
+# name: rate_unknown
+# type: matrix
+# rows: 1
+# columns: 3
+ 0.92850119002159415 2.113348399996072 0.93804446263391994
+
+
